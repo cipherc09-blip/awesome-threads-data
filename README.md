@@ -42,6 +42,7 @@
 
 ## Datasets
 
+- [FameMetric Follower Concentration](https://famemetric.com/data/research/follower-concentration.csv) - Compares how much of the observed follower total comes from the leading accounts in dated Instagram, X, and Facebook samples.
 - [Threads Dataset Analysis (Kaggle)](https://www.kaggle.com/code/anoopjohny/threads-dataset-analysis) - Exploratory analysis notebook with accompanying social media dataset covering Threads user metrics and engagement data.
 - [scene-genie/instagram-dataset (Hugging Face)](https://huggingface.co/datasets/scene-genie/instagram-dataset) - Publicly available Instagram post dataset on Hugging Face for NLP and computer vision research.
 - [Social Media & Misinformation Dataset 2024 (Kaggle)](https://www.kaggle.com/datasets/imaadmahmood/social-media-and-misinformation-dataset-2024) - Synthetic dataset of social media posts with engagement, sentiment, and misinformation labels for research use.
